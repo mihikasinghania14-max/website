@@ -101,7 +101,8 @@ def main():
         if os.path.exists(extra):
             phone_css += '\n' + open(extra, encoding='utf-8').read()
         name = page_name(f)
-        full_title = SITE_NAME if name == 'index.html' else '%s · %s' % (p['title'], SITE_NAME)
+        # A <title> that already names her is used as-is (Shelf, Index, Gallery, About); others get the site name added.
+        full_title = p['title'] if 'Mihika' in p['title'] else '%s · %s' % (p['title'], SITE_NAME)
         logic_js = logic.replace('</script', '<\\/script')
         doc = f'''<!doctype html>
 <html lang="{p['lang']}">
