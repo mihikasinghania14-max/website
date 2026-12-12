@@ -171,7 +171,6 @@ The header and the big line above are unchanged. Keep these when adding objects 
 - Inference: **Emergent Ventures** link `href="#"` (two places) → the grant page.
 - Redline: Diana Award / Bal Puraskar "result pending".
 - Safe Darshan: district for Vedadri is written as "Krishna" (her words). Since 2022 it is officially **NTR district**; ask if she wants it changed. "Uttar Pradesh Parishad" spelling was never confirmed.
-- Sound button: present on every page but **plays nothing** (it never had audio, it only swaps the icon). Keep it unless she supplies a sound.
 
 ---
 
@@ -221,7 +220,7 @@ The header and the big line above are unchanged. Keep these when adding objects 
 - Index: folder tabs rise 3px on hover; clicking toggles the folder (state `open`); table rows highlight on hover.
 - Gallery: click opens the viewer (state `open`), ← → cycle, × closes.
 - Inference: Copy BibTeX copies an entry and the label becomes "Copied".
-- Sound button: toggles `aria-pressed` and the icon only.
+- Sound button: turns the interface sounds on/off (section 5.7); the choice is remembered across pages.
 - Images are not draggable/selectable (`pointer-events:none` on `img`) as light protection of her work.
 
 ### 5.6 Responsive behaviour (live site only; the design itself is desktop)
@@ -235,7 +234,15 @@ The header and the big line above are unchanged. Keep these when adding objects 
   Add `class="m-keep"` to an element to exclude it (and its children) from the generated phone rules.
 
 ### 5.7 Sounds
-None. See 4.4.
+`src/static/sounds.js` (added to every page by the build) makes very quiet, very short sounds with the Web Audio API.
+No audio files, nothing copied (she asked for Mario Kart sounds; those are Nintendo's recordings and were not used).
+Off by default; the header's round sound button turns them on and the choice is stored in `localStorage` (`ms-sound`).
+Browsers allow sound only after a click/tap/key on the page, so the first sound on each page follows the visitor's first interaction.
+- Shelf books/binders/pencils/easel (`.sp`, hover): soft wooden tick
+- Chess knight (`.knight`, hover) and the Chess page (on first click): **chess move**, a piece set down on a board (her request)
+- Gumball trophy (`.trophy`, hover): tiny rattle · Race bib (`.bib`, hover): two soft start beeps
+- Index folder tab (click): paper flick · Gallery open/next/previous/close: soft click · Turning sound on: one short chirp
+Volume is set by `master.gain.value` (0.55) and each sound's `peak`. Keep them subtle.
 
 ### 5.8 Animations
 Only the subtle ones listed in 5.5. No intro animation (owner rule).

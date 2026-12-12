@@ -135,6 +135,7 @@ def main():
 {logic_js}
 DCMount(Component);
 </script>
+<script src="sounds.js"></script>
 </body>
 </html>
 '''
