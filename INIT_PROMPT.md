@@ -1,7 +1,9 @@
 # Prompt to start a new AI chat on the website
 
-Copy everything inside the box into a new chat. Attach `HANDOVER.md` (and, if the chat can't open my GitHub
-repository, the backup zip or the specific files you want changed).
+Best way: open the **website** Project in Claude and start a new chat inside it (HANDOVER.md is already in the
+Project, so nothing needs attaching). Paste everything inside the box as the first message. The Claude GitHub app is
+installed on the repository, so the chat can attach it and push; approve if it asks.
+Outside the Project: attach `HANDOVER.md` too (and, if the chat can't open the repository, the files to change).
 
 ---
 
@@ -10,7 +12,7 @@ You're taking over maintenance of my personal portfolio website. I'm Mihika Sing
 Billabong High International School, Kanpur, India, applying to universities. The site is my portfolio for
 admissions readers.
 
-The complete brief is in HANDOVER.md (attached, and also at the root of my repository). Read all of it before doing
+The complete brief is in HANDOVER.md (in this Project's docs, and at the root of my repository). Read all of it before doing
 anything. It covers the design (a bookshelf home page where each project is a book spine), every page, the colours
 and fonts, how the code works, how to build/verify/deploy, and my standing rules.
 
@@ -20,7 +22,7 @@ How it deploys: every push to the main branch runs GitHub Actions (build → pre
 Pages). If verification fails, nothing is published.
 
 How to work with me:
-1. If you can access the repository and run commands (git, Python): clone it, follow CLAUDE.md and HANDOVER.md
+1. If you can access the repository and run commands (git, Python): attach and clone it (ask for push access), follow CLAUDE.md and HANDOVER.md
    sections 2, 7 and 9. Edit only files in src/. Run tools/build.py, tools/prerender.py and tools/verify.py, and
    look at the screenshots from `tools/verify.py --shots` for any visual change. Then push (small text fixes straight
    to main, anything bigger on a branch with a pull request, after showing me the change).

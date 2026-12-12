@@ -3,7 +3,7 @@
 This file is the complete brief for anyone (a person or an AI assistant) who picks up this project with no access to
 the conversations it came from. Read it fully before changing anything. Everything needed is in this repository.
 
-Last updated: 12 December 2026.
+Last updated: 13 December 2026.
 
 ---
 
@@ -169,6 +169,10 @@ The header and the big line above are unchanged. Keep these when adding objects 
   <img src="assets/mosaic-group.jpg" alt="The Mosaic of Us team together at the 2026 edition" style="grid-column:span 4;grid-row:span 2;width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">
   ```
   (adjust the alt text to describe the actual photo; `object-position` moves the crop up/down). Commit; it deploys.
+- About: **Resume** button opens the PDF in Drive. She wants it to open the Drive folder "Resume" instead
+  (`https://drive.google.com/drive/folders/1yjihrsHKO_usHYxfQYtJ197GRcyXxjPb`) so she can swap the file later. Switch
+  only once that folder is shared as "Anyone with the link · Viewer" (it was private on 12 Dec 2026). Both are owned by
+  her other Google account, which Drive can show to signed-in viewers; she was offered hosting the PDF on the site instead.
 - Inference: **Emergent Ventures** link `href="#"` (two places) → the grant page.
 - Redline: Diana Award / Bal Puraskar "result pending".
 - Safe Darshan: district for Vedadri is written as "Krishna" (her words). Since 2022 it is officially **NTR district**; ask if she wants it changed. "Uttar Pradesh Parishad" spelling was never confirmed.
