@@ -1,0 +1,342 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "ARSSDC.dc.html": {
+      "h": 1865,
+      "page": "project",
+      "title": "Awards: ARSSDC",
+      "w": 1440,
+      "x": 45660,
+      "y": 0
+    },
+    "About.dc.html": {
+      "h": 900,
+      "page": "shelf",
+      "title": "E · About: tools as pencils",
+      "w": 1440,
+      "x": 3040,
+      "y": 1380
+    },
+    "Awards.dc.html": {
+      "h": 1540,
+      "page": "project",
+      "title": "Awards: all awards",
+      "w": 1440,
+      "x": 47180,
+      "y": 0
+    },
+    "Behes.dc.html": {
+      "h": 1060,
+      "page": "project",
+      "title": "Debating: Behes",
+      "w": 1440,
+      "x": 36540,
+      "y": 0
+    },
+    "CEEW.dc.html": {
+      "h": 1940,
+      "page": "project",
+      "title": "Policy research: CEEW",
+      "w": 1440,
+      "x": 18300,
+      "y": 0
+    },
+    "Cambridge.dc.html": {
+      "h": 2560,
+      "page": "project",
+      "title": "Awards: Learner Awards (OCLA 2026)",
+      "w": 1440,
+      "x": 7660,
+      "y": 0
+    },
+    "CambridgeScience.dc.html": {
+      "h": 1700,
+      "page": "project",
+      "title": "Science: Cambridge Science Competition",
+      "w": 1440,
+      "x": 31980,
+      "y": 0
+    },
+    "Chess.dc.html": {
+      "h": 1090,
+      "page": "project",
+      "title": "Chess: three-time state champion",
+      "w": 1440,
+      "x": 42620,
+      "y": 0
+    },
+    "CodeInPlace.dc.html": {
+      "h": 1540,
+      "page": "project",
+      "title": "Education: Code in Place",
+      "w": 1440,
+      "x": 15260,
+      "y": 0
+    },
+    "Collage.dc.html": {
+      "h": 1000,
+      "is_interactive": true,
+      "page": "gallery",
+      "title": "Gallery: one-screen collage (real artwork)",
+      "w": 1440,
+      "x": 1520,
+      "y": 0
+    },
+    "Coursera.dc.html": {
+      "h": 1810,
+      "page": "project",
+      "title": "Learning: Online courses (Coursera)",
+      "w": 1440,
+      "x": 28940,
+      "y": 0
+    },
+    "DofE.dc.html": {
+      "h": 1260,
+      "page": "project",
+      "title": "Awards: Duke of Edinburgh’s International Award",
+      "w": 1440,
+      "x": 44140,
+      "y": 0
+    },
+    "Edunomix.dc.html": {
+      "h": 2460,
+      "page": "project",
+      "title": "Community service: Edunomix",
+      "w": 1440,
+      "x": 10700,
+      "y": 0
+    },
+    "HeadGirl.dc.html": {
+      "h": 2720,
+      "page": "project",
+      "title": "Leadership: Head Girl",
+      "w": 1440,
+      "x": 38060,
+      "y": 0
+    },
+    "IIMUN.dc.html": {
+      "h": 960,
+      "page": "project",
+      "title": "Debating: IIMUN",
+      "w": 1440,
+      "x": 35020,
+      "y": 0
+    },
+    "Index.dc.html": {
+      "h": 1140,
+      "is_interactive": true,
+      "page": "shelf",
+      "title": "D · Index (list mode)",
+      "w": 1440,
+      "x": 0,
+      "y": 2680
+    },
+    "Inference.dc.html": {
+      "h": 2960,
+      "page": "project",
+      "title": "Research: Bayesian inference (paper)",
+      "w": 1440,
+      "x": 4620,
+      "y": 0
+    },
+    "LARPing.dc.html": {
+      "h": 1840,
+      "page": "project",
+      "title": "Research: LARPing",
+      "w": 1440,
+      "x": 27420,
+      "y": 0
+    },
+    "MayorAward.dc.html": {
+      "h": 1150,
+      "page": "project",
+      "title": "Awards: Mayor’s Award for Top Learners",
+      "w": 1440,
+      "x": 33500,
+      "y": 0
+    },
+    "MosaicOfUs.dc.html": {
+      "h": 4540,
+      "page": "project",
+      "title": "Art: The Mosaic of Us",
+      "w": 1440,
+      "x": 41100,
+      "y": 0
+    },
+    "Motley.dc.html": {
+      "h": 3205,
+      "page": "project",
+      "title": "Product design: Motley",
+      "w": 1440,
+      "x": 9180,
+      "y": 0
+    },
+    "PicklClub.dc.html": {
+      "h": 1850,
+      "page": "project",
+      "title": "Brand & design: The Pickl Club",
+      "w": 1440,
+      "x": 39580,
+      "y": 0
+    },
+    "RSI.dc.html": {
+      "h": 2900,
+      "page": "project",
+      "title": "Research: RSI India",
+      "w": 1440,
+      "x": 6140,
+      "y": 0
+    },
+    "Redline.dc.html": {
+      "h": 3256,
+      "page": "project",
+      "title": "Project Redline (real content)",
+      "w": 1452,
+      "x": 3088,
+      "y": 0
+    },
+    "Runner.dc.html": {
+      "h": 1160,
+      "page": "project",
+      "title": "Running: Scraping By",
+      "w": 1440,
+      "x": 30460,
+      "y": 0
+    },
+    "SafeDarshan.dc.html": {
+      "h": 3330,
+      "page": "project",
+      "title": "Social justice: Safe Darshan",
+      "w": 1440,
+      "x": 25900,
+      "y": 0
+    },
+    "Shelf.dc.html": {
+      "h": 1220,
+      "is_interactive": true,
+      "page": "shelf",
+      "title": "A · Home: the bookcase",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Upcycle.dc.html": {
+      "h": 1500,
+      "page": "project",
+      "title": "Service: Upcycling Art Camp",
+      "w": 1440,
+      "x": 22860,
+      "y": 0
+    },
+    "WSC.dc.html": {
+      "h": 2280,
+      "page": "project",
+      "title": "Awards: World Scholar's Cup",
+      "w": 1440,
+      "x": 24380,
+      "y": 0
+    },
+    "WSS.dc.html": {
+      "h": 1700,
+      "page": "project",
+      "title": "Science: World Science Scholars",
+      "w": 1440,
+      "x": 19820,
+      "y": 0
+    },
+    "WhoPays.dc.html": {
+      "h": 2920,
+      "page": "project",
+      "title": "Research: Environmental justice (Kanpur Mayor's Office)",
+      "w": 1440,
+      "x": 12220,
+      "y": 0
+    },
+    "Young4STEM.dc.html": {
+      "h": 2280,
+      "page": "project",
+      "title": "Science: Young4STEM",
+      "w": 1440,
+      "x": 21340,
+      "y": 0
+    },
+    "Youthtopia.dc.html": {
+      "h": 1975,
+      "page": "project",
+      "title": "Social impact: Youthtopia",
+      "w": 1440,
+      "x": 16780,
+      "y": 0
+    },
+    "ZNotes.dc.html": {
+      "h": 2100,
+      "page": "project",
+      "title": "Education: ZNotes",
+      "w": 1440,
+      "x": 13740,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-28T05:55:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "page": "shelf",
+    "view": "canvas"
+  },
+  "notes": {},
+  "order": [
+    "Shelf.dc.html",
+    "Index.dc.html",
+    "About.dc.html",
+    "Collage.dc.html",
+    "Redline.dc.html",
+    "Inference.dc.html",
+    "RSI.dc.html",
+    "Cambridge.dc.html",
+    "Motley.dc.html",
+    "Edunomix.dc.html",
+    "WhoPays.dc.html",
+    "ZNotes.dc.html",
+    "CodeInPlace.dc.html",
+    "Youthtopia.dc.html",
+    "CEEW.dc.html",
+    "WSS.dc.html",
+    "Young4STEM.dc.html",
+    "Upcycle.dc.html",
+    "WSC.dc.html",
+    "SafeDarshan.dc.html",
+    "LARPing.dc.html",
+    "Coursera.dc.html",
+    "Runner.dc.html",
+    "CambridgeScience.dc.html",
+    "MayorAward.dc.html",
+    "IIMUN.dc.html",
+    "Behes.dc.html",
+    "HeadGirl.dc.html",
+    "PicklClub.dc.html",
+    "MosaicOfUs.dc.html",
+    "Chess.dc.html",
+    "DofE.dc.html",
+    "ARSSDC.dc.html",
+    "Awards.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "shelf",
+      "name": "Main Pages"
+    },
+    {
+      "id": "project",
+      "name": "Individual Pages"
+    },
+    {
+      "id": "gallery",
+      "name": "Gallery"
+    }
+  ],
+  "title": "Personal website mockups"
+}

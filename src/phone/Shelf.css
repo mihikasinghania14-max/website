@@ -1,0 +1,9 @@
+/* Phone-only overrides for the Shelf page (applied below 760px). */
+html.dc-phone .shelf-wrap{display:grid!important;grid-template-columns:max-content;overflow-x:auto;overflow-y:hidden;margin:36px 0 0;padding:0 0 30px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+html.dc-phone .shelf-wrap::-webkit-scrollbar{display:none}
+html.dc-phone .shelf-wrap>div{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important}
+html.dc-phone .shelf-wrap>div:nth-child(1){height:6px!important}
+html.dc-phone .shelf-wrap>div:nth-child(2){height:22px!important}
+html.dc-phone .shelf-wrap>div:nth-child(3){order:-1;zoom:.62;width:max-content!important;padding:0 32px;gap:40px!important;justify-content:flex-start!important}
+html.dc-phone .shelf-wrap span[style*="top:calc(100% + 16px)"]{font-size:15px!important}
+html.dc-phone .shelf-bar{display:none!important}

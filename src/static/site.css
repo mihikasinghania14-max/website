@@ -1,0 +1,8 @@
+/* Site frame around the canvas pages. The pages' own styles are unchanged. */
+html, body { margin: 0; padding: 0; }
+body { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.dc-stage { width: 1440px; margin: 0 auto; zoom: var(--dc-zoom, 1); }
+#dc-root > .dc-page { margin: 0 auto; }
+img { max-width: none; }
+html.dc-phone .dc-stage { width: 100%; }
+html.dc-phone body { overflow-x: hidden; }

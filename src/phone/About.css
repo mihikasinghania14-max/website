@@ -1,0 +1,4 @@
+/* Phone-only overrides for the About page (applied below 760px). */
+html.dc-phone .pencils{position:relative!important;right:auto!important;bottom:auto!important;zoom:.5;margin:48px auto 0;width:max-content;justify-content:center}
+html.dc-phone .dc-page>div[style*="left:700px"]{margin-left:0!important;margin-right:0!important}
+html.dc-phone .dc-page>p[style*="left:720px"]{margin:14px 20px 40px!important}

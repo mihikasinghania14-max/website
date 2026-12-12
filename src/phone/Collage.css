@@ -1,0 +1,11 @@
+/* Phone-only overrides for the Collage page (applied below 760px). */
+html.dc-phone .art{width:100%!important;height:auto!important;flex:1 1 100%!important}
+html.dc-phone .art img{width:100%!important;height:auto!important;position:static!important}
+html.dc-phone .dc-page>div[style*="inset:0"],html.dc-phone [role=dialog]{position:fixed!important}
+html.dc-phone [role=dialog]{flex-wrap:nowrap!important;padding:72px 14px 96px!important}
+html.dc-phone [role=dialog] figure{width:100%}
+html.dc-phone [role=dialog] img{max-width:100%!important;max-height:62vh!important}
+html.dc-phone [role=dialog] figcaption{flex-wrap:wrap;justify-content:center;text-align:center}
+html.dc-phone [role=dialog] .ov[aria-label="Previous work"]{position:absolute!important;left:20px;bottom:24px}
+html.dc-phone [role=dialog] .ov[aria-label="Next work"]{position:absolute!important;right:20px;bottom:24px}
+html.dc-phone [role=dialog] .ov[aria-label="Close"]{right:16px!important;top:16px!important}

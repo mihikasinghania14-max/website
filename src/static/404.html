@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found · Mihika Singhania</title>
+<link id="fav" rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Geist+Mono:wght@400&display=swap">
+<style>
+html,body{margin:0;background:#FFFFFF;color:#111111}
+main{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:40px 20px;box-sizing:border-box;text-align:center}
+p{margin:0;font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#4a4842}
+h1{margin:0;font-family:'Newsreader',serif;font-weight:500;font-size:44px;line-height:1.1}
+a{font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#111111}
+</style>
+</head>
+<body>
+<main>
+<p>404</p>
+<h1>This one isn’t on the shelf.</h1>
+<a id="home" href="/">← Back to the shelf</a>
+</main>
+<script>
+/* Works for both user sites (name.github.io) and project sites (name.github.io/repo/). */
+(function () {
+  var parts = location.pathname.split('/').filter(Boolean);
+  var base = location.hostname.endsWith('github.io') && parts.length && !/\.html?$/.test(parts[0]) ? '/' + parts[0] + '/' : '/';
+  document.getElementById('home').setAttribute('href', base);
+  document.getElementById('fav').setAttribute('href', base + 'favicon.ico');
+})();
+</script>
+</body>
+</html>
