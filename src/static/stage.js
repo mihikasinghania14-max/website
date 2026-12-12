@@ -6,7 +6,7 @@
     var w = d.clientWidth || window.innerWidth;
     var phone = w < PHONE;
     d.classList.toggle('dc-phone', phone);
-    d.style.setProperty('--dc-zoom', phone || w >= W ? 1 : w / W);
+    d.style.setProperty('--dc-zoom', phone || w >= W ? 1 : Math.floor(w / W * 1000) / 1000);  // round down so the page never pokes 1px past the window
   }
   fit();
   window.addEventListener('resize', fit);
