@@ -22,7 +22,8 @@ off the shelf" to open its page. A second way in is the **Index**, a stack of co
 
 **Where it lives:**
 - Source and tooling: this GitHub repository (account `mihikasinghania14-max`).
-- Live site: GitHub Pages, built and deployed automatically by `.github/workflows/deploy.yml` on every push to `main`.
+- Live site: **https://mihikasinghania.com** (her own domain), served by GitHub Pages and built/deployed automatically
+  by `.github/workflows/deploy.yml` on every push to `main`. Repository: `mihikasinghania14-max/website`.
 - Origin: the pages were designed in a Claude Design canvas (artifact "Personal website mockups",
   `https://claude.ai/code/artifact/8d76e20d-51b3-4924-9abf-f7110e5b0825`). **This repository is now the master copy.**
   Do not assume the canvas is reachable or up to date. If the owner edits the canvas again, its `.dc.html` files can be
@@ -33,7 +34,7 @@ off the shelf" to open its page. A second way in is the **Index**, a stack of co
 ## 2. Quick start (for an agent with a shell and git)
 
 ```bash
-git clone https://github.com/mihikasinghania14-max/<repo>.git && cd <repo>
+git clone https://github.com/mihikasinghania14-max/website.git && cd website
 pip install -r requirements.txt && python3 -m playwright install chromium   # once
 python3 tools/build.py && python3 tools/prerender.py && python3 tools/verify.py   # must end with "OK"
 python3 tools/preview.py      # http://127.0.0.1:8000 to look at it
@@ -151,7 +152,16 @@ Live filenames are `<Name>.html` (the Shelf is `index.html`). Sources are `src/p
 | Running | `Runner` | Race log, "I famously run without music." |
 
 ### 4.4 Open items (things the owner has said will come later)
-- Mosaic of Us: drop the **group photo** into the empty tile (replace the `<div aria-label="Group photo, to be added" ...>` block with an `<img>` spanning 4 columns × 2 rows, same style as the other tiles).
+- Mosaic of Us: the **group photo**. Steps: (1) save the photo as `mosaic-group.jpg` (landscape, about 1600px wide)
+  and upload it to `src/assets/`; (2) in `src/pages/MosaicOfUs.dc.html` replace this exact block
+  ```html
+  <div aria-label="Group photo, to be added" style="grid-column:span 4;grid-row:span 2;background:#F7F6F1;border:1px dashed rgba(17,17,17,.28);display:flex;align-items:center;justify-content:center"><span style="font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#4a4842">Group photo · to come</span></div>
+  ```
+  with
+  ```html
+  <img src="assets/mosaic-group.jpg" alt="The Mosaic of Us team together at the 2026 edition" style="grid-column:span 4;grid-row:span 2;width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">
+  ```
+  (adjust the alt text to describe the actual photo; `object-position` moves the crop up/down). Commit; it deploys.
 - About: **Resume** button `href="#"` → her resume link.
 - Inference: **Emergent Ventures** link `href="#"` (two places) → the grant page.
 - Redline: Diana Award / Bal Puraskar "result pending".
@@ -336,8 +346,11 @@ look at it (`tools/preview.py` or `verify.py --shots` → `_shots/*_390.png`, `*
 - One-time setting (owner): repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 - Manual re-deploy: Actions tab → "Build and deploy" → Run workflow.
 - Pull requests run build + verify only (a safe preview check).
-- URL: `https://mihikasinghania14-max.github.io/` if the repo is named `mihikasinghania14-max.github.io`,
-  otherwise `https://mihikasinghania14-max.github.io/<repo>/`. All paths are relative, so both work.
+- Custom domain **mihikasinghania.com**: set in Settings → Pages → Custom domain (with an Actions deploy no CNAME
+  file is needed). DNS at the domain registrar: four `A` records for `@` → 185.199.108.153, 185.199.109.153,
+  185.199.110.153, 185.199.111.153 (optional `AAAA` → 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153,
+  2606:50c0:8003::153), and `CNAME` `www` → `mihikasinghania14-max.github.io`. Then tick "Enforce HTTPS".
+  Without the domain the site is at `https://mihikasinghania14-max.github.io/website/`. All paths are relative, so both work.
 - **Fallback without Actions**: run the build locally (or use `site-built/` from the backup zip), put the contents of
   `_site/` in a branch/folder and set Pages to "Deploy from a branch".
 

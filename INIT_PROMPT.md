@@ -14,8 +14,8 @@ The complete brief is in HANDOVER.md (attached, and also at the root of my repos
 anything. It covers the design (a bookshelf home page where each project is a book spine), every page, the colours
 and fonts, how the code works, how to build/verify/deploy, and my standing rules.
 
-Repository: https://github.com/mihikasinghania14-max/<REPO-NAME>
-Live site:  https://mihikasinghania14-max.github.io/<REPO-NAME-OR-BLANK>/
+Repository: https://github.com/mihikasinghania14-max/website
+Live site:  https://mihikasinghania.com
 How it deploys: every push to the main branch runs GitHub Actions (build → prerender → verify → publish to GitHub
 Pages). If verification fails, nothing is published.
 
