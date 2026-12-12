@@ -136,7 +136,7 @@ The header and the big line above are unchanged. Keep these when adding objects 
 | LARPing | `LARPing` | Interview-based essay and game on paid "evidence of merit"; five interviewees. (No public link to the essay/game yet.) |
 | Motley | `Motley` | Furniture from factory offcuts; built at VISAAVAA Industries, Lucknow; patent pending; VISAAVAA logo; maker portfolio (Google Drive link). |
 | Head Girl | `HeadGirl` | Head Girl 2026–27; what I changed (A-Level Further Maths, exam gaps, The Mosaic of Us); AND grid: TEDxBHIS, Basketball captain, Theatre (Friar Laurence, Romeo and Juliet in the style of Bertolt Brecht), Track and field; photos incl. cast photo next to the Mosaic sign photo. |
-| The Mosaic of Us | `MosaicOfUs` | School art festival, founding team, Head of Design, raised over $11,000; 01 first edition (20 Dec 2025, 7 photos); 02 This year (12 Dec 2026, competitions, stalls, 8 photos + **one empty "Group photo · to come" tile to fill**). |
+| The Mosaic of Us | `MosaicOfUs` | School art festival, founding team, Head of Design, raised over $11,000; Instagram row ("The exhibit’s Instagram") with a Dainik Bhaskar press row under it (12 Dec 2026, Hindi); 01 first edition (20 Dec 2025, 7 photos); 02 This year (12 Dec 2026, competitions, stalls, 8 photos + **one empty "Group photo · to come" tile to fill**). |
 | Edunomix | `Edunomix` | Free economics/finance classes, Director, 32 chapters, Ukraine series with VCHYSYA, essay contest, Instagram posts, links. |
 | The Pickl Club | `PicklClub` | Pickleball arena brand, Creative Director, $36,000 merch, Franklin Sports partnership. |
 | CEEW | `CEEW` | Green Finance Centre research internship, Mar–Jul 2026, internship letter, DPI flow chart. |
@@ -229,8 +229,9 @@ The header and the big line above are unchanged. Keep these when adding objects 
 - **760–1439px**: the whole page is scaled with CSS `zoom` (set by `src/static/stage.js`), identical layout.
 - **<760px (phones)**: `html.dc-phone` is set and a phone layout applies: generated rules from `tools/mobile.py`
   (grids to one or two columns, rows wrap, big padding/type/widths reduced, absolutely placed blocks join the flow)
-  plus hand-written overrides in `src/phone/<Page>.css`. On the Shelf each shelf becomes a sideways-scrolling strip
-  at 62% size and the hover bar is hidden; About's pencils are shown at 50% under the text; the Index folders stack
+  plus hand-written overrides in `src/phone/<Page>.css`. On the Shelf each shelf wraps onto several shorter shelves
+  at 62% size (no sideways scrolling; each wrapped line gets its own plank from the groups' `::after`, labels are
+  centred under their group) and the hover bar is hidden; About's pencils are shown at 50% under the text; the Index folders stack
   with a staggered tab offset and a compact table; the Gallery shows full-width images and a fixed viewer.
   Add `class="m-keep"` to an element to exclude it (and its children) from the generated phone rules.
 
