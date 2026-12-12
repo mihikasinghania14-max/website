@@ -100,7 +100,7 @@ Tab titles: Shelf "Mihika’s Shelf", Index "Mihika’s Folders", Gallery "Mihik
 | Shelf (home, tab title "Mihika’s Shelf") | `Shelf.dc.html` → `index.html` | Header "THE SHELF · 2009–NOW", h1 "I build for people who don't show up in the data.", side note "Pull one off the shelf. Want to talk about any of these? singhaniamihika0@gmail.com" (mailto). Two shelves of books/objects grouped and labelled. A hover bar at the bottom shows category, title, one line and an "Open it" link for whatever is hovered. Shelf/Index pill switch top right. |
 | Index (tab "Mihika’s Folders") | `Index.dc.html` | Dark page (`#101010`). Seven coloured folder tabs, all closed by default; click one to open it. Each open folder has a big name, a blurb, "See them on the shelf" and a table of entries (No., Title, Role, Year, →). Data lives in the page's logic (array `F`). |
 | Gallery (tab "Mihika’s Gallery") | `Collage.dc.html` → `Collage.html` | "I like art". 16 artworks in rows; click one for a full-screen viewer with ← → and ×. Data in the logic (array `D`: src, title, medium, alt). |
-| About (tab "Mihika Singhania") | `About.dc.html` | h1 = the one-liner; paragraph about leftovers and Hot Wheels; Based in Kanpur, India; Studying at Billabong High International School, Kanpur; buttons Write to me (mailto with subject "Hello from your website"), Resume ↗ (her Google Drive resume, opens in a new tab), LinkedIn, ORCID; seven overlapping pencils of different heights labelled Fig. A1–A7 (LaTeX, Python, GIS mapping, AutoCAD, YOLOv8, Photoshop, MCMC diagnostics in red) on a small shelf, caption "Fig. A — Tools I use most." |
+| About (tab "Mihika Singhania") | `About.dc.html` | h1 = the one-liner; paragraph about leftovers and Hot Wheels; Based in Kanpur, India; Studying at Billabong High International School, Kanpur; buttons Write to me (mailto with subject "Hello from your website"), Resume ↗ (opens her Google Drive folder "Resume", shared as anyone-with-the-link, in a new tab; she swaps the PDF inside it herself, so the link never needs changing), LinkedIn, ORCID; seven overlapping pencils of different heights labelled Fig. A1–A7 (LaTeX, Python, GIS mapping, AutoCAD, YOLOv8, Photoshop, MCMC diagnostics in red) on a small shelf, caption "Fig. A — Tools I use most." |
 | Awards | `Awards.dc.html` | "All awards", reached from the gumball trophy. 15 cards, three per row, each with a mini book spine and "open its book →" link (WaveSparks has no link). |
 
 ### 4.2 The shelf contents (left to right)
@@ -169,10 +169,6 @@ The header and the big line above are unchanged. Keep these when adding objects 
   <img src="assets/mosaic-group.jpg" alt="The Mosaic of Us team together at the 2026 edition" style="grid-column:span 4;grid-row:span 2;width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">
   ```
   (adjust the alt text to describe the actual photo; `object-position` moves the crop up/down). Commit; it deploys.
-- About: **Resume** button opens the PDF in Drive. She wants it to open the Drive folder "Resume" instead
-  (`https://drive.google.com/drive/folders/1yjihrsHKO_usHYxfQYtJ197GRcyXxjPb`) so she can swap the file later. Switch
-  only once that folder is shared as "Anyone with the link · Viewer" (it was private on 12 Dec 2026). Both are owned by
-  her other Google account, which Drive can show to signed-in viewers; she was offered hosting the PDF on the site instead.
 - Inference: **Emergent Ventures** link `href="#"` (two places) → the grant page.
 - Redline: Diana Award / Bal Puraskar "result pending".
 - Safe Darshan: district for Vedadri is written as "Krishna" (her words). Since 2022 it is officially **NTR district**; ask if she wants it changed. "Uttar Pradesh Parishad" spelling was never confirmed.
