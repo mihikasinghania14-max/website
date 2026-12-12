@@ -100,7 +100,7 @@ Tab titles: Shelf "Mihika’s Shelf", Index "Mihika’s Folders", Gallery "Mihik
 | Shelf (home, tab title "Mihika’s Shelf") | `Shelf.dc.html` → `index.html` | Header "THE SHELF · 2009–NOW", h1 "I build for people who don't show up in the data.", side note "Pull one off the shelf. Want to talk about any of these? singhaniamihika0@gmail.com" (mailto). Two shelves of books/objects grouped and labelled. A hover bar at the bottom shows category, title, one line and an "Open it" link for whatever is hovered. Shelf/Index pill switch top right. |
 | Index (tab "Mihika’s Folders") | `Index.dc.html` | Dark page (`#101010`). Seven coloured folder tabs, all closed by default; click one to open it. Each open folder has a big name, a blurb, "See them on the shelf" and a table of entries (No., Title, Role, Year, →). Data lives in the page's logic (array `F`). |
 | Gallery (tab "Mihika’s Gallery") | `Collage.dc.html` → `Collage.html` | "I like art". 16 artworks in rows; click one for a full-screen viewer with ← → and ×. Data in the logic (array `D`: src, title, medium, alt). |
-| About (tab "Mihika Singhania") | `About.dc.html` | h1 = the one-liner; paragraph about leftovers and Hot Wheels; Based in Kanpur, India; Studying at Billabong High International School, Kanpur; buttons Write to me (mailto with subject "Hello from your website"), **Resume (link still `#`, pending)**, LinkedIn, ORCID; seven overlapping pencils of different heights labelled Fig. A1–A7 (LaTeX, Python, GIS mapping, AutoCAD, YOLOv8, Photoshop, MCMC diagnostics in red) on a small shelf, caption "Fig. A — Tools I use most." |
+| About (tab "Mihika Singhania") | `About.dc.html` | h1 = the one-liner; paragraph about leftovers and Hot Wheels; Based in Kanpur, India; Studying at Billabong High International School, Kanpur; buttons Write to me (mailto with subject "Hello from your website"), Resume ↗ (her Google Drive resume, opens in a new tab), LinkedIn, ORCID; seven overlapping pencils of different heights labelled Fig. A1–A7 (LaTeX, Python, GIS mapping, AutoCAD, YOLOv8, Photoshop, MCMC diagnostics in red) on a small shelf, caption "Fig. A — Tools I use most." |
 | Awards | `Awards.dc.html` | "All awards", reached from the gumball trophy. 15 cards, three per row, each with a mini book spine and "open its book →" link (WaveSparks has no link). |
 
 ### 4.2 The shelf contents (left to right)
@@ -169,7 +169,6 @@ The header and the big line above are unchanged. Keep these when adding objects 
   <img src="assets/mosaic-group.jpg" alt="The Mosaic of Us team together at the 2026 edition" style="grid-column:span 4;grid-row:span 2;width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">
   ```
   (adjust the alt text to describe the actual photo; `object-position` moves the crop up/down). Commit; it deploys.
-- About: **Resume** button `href="#"` → her resume link.
 - Inference: **Emergent Ventures** link `href="#"` (two places) → the grant page.
 - Redline: Diana Award / Bal Puraskar "result pending".
 - Safe Darshan: district for Vedadri is written as "Krishna" (her words). Since 2022 it is officially **NTR district**; ask if she wants it changed. "Uttar Pradesh Parishad" spelling was never confirmed.
@@ -239,7 +238,7 @@ The header and the big line above are unchanged. Keep these when adding objects 
 `src/static/sounds.js` (added to every page by the build) makes very quiet, very short sounds with the Web Audio API.
 No audio files, nothing copied (she asked for Mario Kart sounds; those are Nintendo's recordings and were not used).
 Off by default; the header's round sound button turns them on and the choice is stored in `localStorage` (`ms-sound`).
-Browsers allow sound only after a click/tap/key on the page, so the first sound on each page follows the visitor's first interaction.
+Browsers allow sound only after the visitor has clicked, tapped or pressed a key on the site. Clicking through from another page counts, so hover sounds work straight away. On a page opened by typing the address or reloading, Chrome usually allows it too once she has used the site before; otherwise one click anywhere unlocks it. `play()` waits for the audio to wake up (`resume()`) rather than dropping the sound, and `pointerdown`/`touchstart` also unlock it. Test with Playwright using `--autoplay-policy=document-user-activation-required`; `window.__sfx.played` logs what played.
 - Shelf books/binders/pencils/easel (`.sp`, hover): soft wooden tick
 - Chess knight (`.knight`, hover) and the Chess page (on first click): **chess move**, a piece set down on a board (her request)
 - Gumball trophy (`.trophy`, hover): tiny rattle · Race bib (`.bib`, hover): two soft start beeps

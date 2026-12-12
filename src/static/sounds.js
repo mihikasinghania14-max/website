@@ -86,8 +86,16 @@
     if (now - last < 45) return;          // never stack sounds when sweeping across the shelf
     last = now;
     var c = audio();
-    if (!c || c.state !== 'running') { window.__sfx.played.push(name + ':locked'); return; }
-    try { SOUNDS[name](c.currentTime + 0.005); window.__sfx.played.push(name); } catch (e) {}
+    if (!c) return;
+    var go = function () { try { SOUNDS[name](c.currentTime + 0.005); window.__sfx.played.push(name); } catch (e) {} };
+    if (c.state === 'running') { go(); return; }
+    // A new audio context starts paused and resumes a moment later: wait for it instead of dropping the sound.
+    // If the browser still blocks sound (no click on the site yet), it stays silent until the first click.
+    var t0 = performance.now();
+    c.resume().then(function () {
+      if (c.state === 'running' && performance.now() - t0 < 400) go();
+      else window.__sfx.played.push(name + ':late');
+    }, function () { window.__sfx.played.push(name + ':locked'); });
   }
   window.__sfx.play = play;
 
@@ -120,6 +128,8 @@
     else if (closest(t, '.art') || closest(t, '.ov')) play('click');
   }, true);
   document.addEventListener('keydown', function () { if (on()) audio(); }, true);
+  document.addEventListener('pointerdown', function () { if (on()) audio(); }, true);
+  document.addEventListener('touchstart', function () { if (on()) audio(); }, { capture: true, passive: true });
 
   // restore the visitor's choice from the previous page
   function restore() {
@@ -127,6 +137,7 @@
     try { want = localStorage.getItem(KEY) === '1'; } catch (err) {}
     var b = document.querySelector('button[aria-pressed]');
     if (want && b && b.getAttribute('aria-pressed') !== 'true' && b.onclick) b.onclick.call(b, new Event('click'));
+    if (want) audio();   // after a click-through from another page of the site, browsers let this start right away
     // the Chess page greets with a single move once sound is available
     if (document.body.getAttribute('data-page') === 'Chess') {
       var done = false;
