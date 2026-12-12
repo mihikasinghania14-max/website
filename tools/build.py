@@ -26,8 +26,16 @@ HOME = 'Shelf'  # Shelf.dc.html becomes index.html
 
 
 def page_name(dc_file):
+    """File name of the built page."""
     base = dc_file[:-len('.dc.html')]
     return 'index.html' if base == HOME else base + '.html'
+
+
+def page_link(dc_file):
+    """Address used in links: clean, without .html (GitHub Pages serves Name.html for /Name).
+    The home page is ./ (the site root)."""
+    base = dc_file[:-len('.dc.html')]
+    return './' if base == HOME else base
 
 
 def asset_index():
@@ -46,8 +54,12 @@ def rewrite(text, assets, problems, page):
             return m.group(0)
         return 'assets/' + assets[i]
     text = re.sub(r'/_blob/([0-9a-f]{32})', blob, text)
-    # links between pages: Name.dc.html -> Name.html (Shelf -> index.html)
-    text = re.sub(r'\b([A-Za-z0-9_-]+)\.dc\.html', lambda m: page_name(m.group(0)), text)
+    # links between pages: Name.dc.html -> Name (Shelf -> ./)
+    def link(m):
+        if not os.path.exists(os.path.join(SRC, 'pages', m.group(0))):
+            problems.append('%s: link to a page that does not exist: %s' % (page, m.group(0)))
+        return page_link(m.group(0))
+    text = re.sub(r'\b([A-Za-z0-9_-]+)\.dc\.html', link, text)
     return text
 
 
@@ -101,8 +113,9 @@ def main():
         if os.path.exists(extra):
             phone_css += '\n' + open(extra, encoding='utf-8').read()
         name = page_name(f)
-        # A <title> that already names her is used as-is (Shelf, Index, Gallery, About); others get the site name added.
-        full_title = p['title'] if 'Mihika' in p['title'] else '%s · %s' % (p['title'], SITE_NAME)
+        # Tab titles: a <title> that already names her is used as-is (Shelf, Index, Gallery, About);
+        # every other page (projects, Awards) shows just her name, as she asked.
+        full_title = p['title'] if 'Mihika' in p['title'] else SITE_NAME
         logic_js = logic.replace('</script', '<\\/script')
         doc = f'''<!doctype html>
 <html lang="{p['lang']}">

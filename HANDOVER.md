@@ -89,7 +89,9 @@ Pushing to `main` deploys. A pull request runs the same build and checks without
 
 ## 4. Site map and every page
 
-Live filenames are `<Name>.html` (the Shelf is `index.html`). Sources are `src/pages/<Name>.dc.html`.
+Live filenames are `<Name>.html` (the Shelf is `index.html`), shown in the address bar without `.html` (e.g. `mihikasinghania.com/Redline`). Sources are `src/pages/<Name>.dc.html`.
+
+Tab titles: Shelf "Mihika’s Shelf", Index "Mihika’s Folders", Gallery "Mihika’s Gallery", About and every project page / Awards "Mihika Singhania", 404 "Not Found!". Rule in `tools/build.py`: a `<title>` containing "Mihika" is used as-is, any other page shows "Mihika Singhania".
 `notes/PAGES.md` (generated) lists every page's headings and outside links; `notes/ASSETS.md` lists every image.
 
 ### 4.1 Main pages (top navigation on each: Shelf · Index · Gallery · About, plus the sound button)
@@ -304,7 +306,7 @@ Template rules (implemented by `src/static/dc-lite.js`):
 - `<sc-if value="{{ cond }}">…</sc-if>` and `<sc-for list="{{ items }}" as="item">…{{ item.x }} {{ $index }}…</sc-for>`.
 - Events: `onClick="{{ fn }}"`, `onMouseEnter="{{ fn }}"` (any `onXxx`), where `fn` comes from `renderVals()`.
 - `this.setState({...})` re-renders; the DOM is patched in place (no reloads, animations don't restart).
-- Links between pages are written `Name.dc.html`; the build rewrites them to `Name.html` (`Shelf` → `index.html`).
+- Links between pages are written `Name.dc.html`; the build rewrites them to clean addresses: `Name` (no `.html`; GitHub Pages serves `Name.html` for `/Name`, and old `.html` links keep working) and `./` for the Shelf. The build stops with an error if a link points to a page that doesn't exist.
 - Images: `/_blob/<32-hex id>` (canvas style) is rewritten to `assets/<id>.<ext>`; or write `assets/<file>` directly.
 - Keep styles inline (that is how the design is authored); shared classes go in the page's `<helmet><style>`.
 

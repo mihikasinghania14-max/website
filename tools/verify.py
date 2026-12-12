@@ -38,7 +38,9 @@ for f in pages:
             used.add(p[7:])
             if p[7:] not in assets:
                 problems.append('%s: missing image %s' % (f, p))
-        elif p and p not in files:
+        elif p in ('./', '.'):
+            continue
+        elif p and p not in files and p + '.html' not in files:
             problems.append('%s: link to missing page %s' % (f, p))
 unused = sorted(assets - used)
 
