@@ -4,6 +4,6 @@ html.dc-phone .shelf-wrap::-webkit-scrollbar{display:none}
 html.dc-phone .shelf-wrap>div{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important}
 html.dc-phone .shelf-wrap>div:nth-child(1){height:6px!important}
 html.dc-phone .shelf-wrap>div:nth-child(2){height:22px!important}
-html.dc-phone .shelf-wrap>div:nth-child(3){order:-1;zoom:.62;width:max-content!important;padding:0 32px;gap:40px!important;justify-content:flex-start!important}
+html.dc-phone .shelf-wrap>div:nth-child(3){order:-1;zoom:.62;transform:none!important;width:max-content!important;padding:0 32px;gap:40px!important;justify-content:flex-start!important}
 html.dc-phone .shelf-wrap span[style*="top:calc(100% + 16px)"]{font-size:15px!important}
 html.dc-phone .shelf-bar{display:none!important}

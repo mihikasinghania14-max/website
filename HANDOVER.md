@@ -95,13 +95,18 @@ Live filenames are `<Name>.html` (the Shelf is `index.html`). Sources are `src/p
 ### 4.1 Main pages (top navigation on each: Shelf · Index · Gallery · About, plus the sound button)
 | Page | Source | What it is |
 |---|---|---|
-| Shelf (home) | `Shelf.dc.html` → `index.html` | Header "THE SHELF · 2009–NOW", h1 "I build for people who don't show up in the data.", side note "Pull one off the shelf. Want to talk about any of these? singhaniamihika0@gmail.com" (mailto). Two shelves of books/objects grouped and labelled. A hover bar at the bottom shows category, title, one line and an "Open it" link for whatever is hovered. Shelf/Index pill switch top right. |
-| Index | `Index.dc.html` | Dark page (`#101010`). Seven coloured folder tabs; click one to open it (first one open by default). Each open folder has a big name, a blurb, "See them on the shelf" and a table of entries (No., Title, Role, Year, →). Data lives in the page's logic (array `F`). |
-| Gallery | `Collage.dc.html` → `Collage.html` | "I like art". 16 artworks in rows; click one for a full-screen viewer with ← → and ×. Data in the logic (array `D`: src, title, medium, alt). |
-| About | `About.dc.html` | h1 = the one-liner; paragraph about leftovers and Hot Wheels; Based in Kanpur, India; Studying at Billabong High International School, Kanpur; buttons Write to me (mailto with subject "Hello from your website"), **Resume (link still `#`, pending)**, LinkedIn, ORCID; seven overlapping pencils of different heights labelled Fig. A1–A7 (LaTeX, Python, GIS mapping, AutoCAD, YOLOv8, Photoshop, MCMC diagnostics in red) on a small shelf, caption "Fig. A — Tools I use most." |
+| Shelf (home, tab title "Mihika’s Shelf") | `Shelf.dc.html` → `index.html` | Header "THE SHELF · 2009–NOW", h1 "I build for people who don't show up in the data.", side note "Pull one off the shelf. Want to talk about any of these? singhaniamihika0@gmail.com" (mailto). Two shelves of books/objects grouped and labelled. A hover bar at the bottom shows category, title, one line and an "Open it" link for whatever is hovered. Shelf/Index pill switch top right. |
+| Index (tab "Mihika’s Folders") | `Index.dc.html` | Dark page (`#101010`). Seven coloured folder tabs, all closed by default; click one to open it. Each open folder has a big name, a blurb, "See them on the shelf" and a table of entries (No., Title, Role, Year, →). Data lives in the page's logic (array `F`). |
+| Gallery (tab "Mihika’s Gallery") | `Collage.dc.html` → `Collage.html` | "I like art". 16 artworks in rows; click one for a full-screen viewer with ← → and ×. Data in the logic (array `D`: src, title, medium, alt). |
+| About (tab "Mihika Singhania") | `About.dc.html` | h1 = the one-liner; paragraph about leftovers and Hot Wheels; Based in Kanpur, India; Studying at Billabong High International School, Kanpur; buttons Write to me (mailto with subject "Hello from your website"), **Resume (link still `#`, pending)**, LinkedIn, ORCID; seven overlapping pencils of different heights labelled Fig. A1–A7 (LaTeX, Python, GIS mapping, AutoCAD, YOLOv8, Photoshop, MCMC diagnostics in red) on a small shelf, caption "Fig. A — Tools I use most." |
 | Awards | `Awards.dc.html` | "All awards", reached from the gumball trophy. 15 cards, three per row, each with a mini book spine and "open its book →" link (WaveSparks has no link). |
 
 ### 4.2 The shelf contents (left to right)
+Layout note (12 Dec 2026): so both shelves and the hover line fit in one laptop screen (about 1440×780), the two
+rows of objects are drawn at 88% (`transform:scale(0.88)` with `transform-origin:0 100%` on each row, rows widened to
+1509px / 1491px so they still span the full width, groups spread with `justify-content:space-between`). Planks are
+7px + 29px, group labels are 11.9px (they show at ~10.5px), the hover bar title is 30px, and the page height is 1042px.
+The header and the big line above are unchanged. Keep these when adding objects to the shelf.
 **Top shelf** (groups with a small label under each):
 - *Social justice*: **Project Redline** (red binder, reflector glow) · **Safe Darshan** (saffron binder, mandala).
 - *Research*: **RSI India** (IISc / 2026 top panel) · **Inference** (navy, upright title, P(θ|x)) · **Environmental Justice** (green contour map, Space Grotesk).
