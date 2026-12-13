@@ -296,7 +296,7 @@ Template rules (implemented by `src/static/dc-lite.js`):
 - `<sc-if value="{{ cond }}">…</sc-if>` and `<sc-for list="{{ items }}" as="item">…{{ item.x }} {{ $index }}…</sc-for>`.
 - Events: `onClick="{{ fn }}"`, `onMouseEnter="{{ fn }}"` (any `onXxx`), where `fn` comes from `renderVals()`.
 - `this.setState({...})` re-renders; the DOM is patched in place (no reloads, animations don't restart).
-- Links between pages are written `Name.dc.html`; the build rewrites them to clean addresses: `Name` (no `.html`; GitHub Pages serves `Name.html` for `/Name`, and old `.html` links keep working) and `./` for the Shelf. The build stops with an error if a link points to a page that doesn't exist.
+- Links between pages are written `Name.dc.html`; the build rewrites them to clean addresses: `Name` (no `.html`; GitHub Pages serves `Name.html` for `/Name`, and old `.html` links keep working) and `./` for the Shelf. The build stops with an error if a link points to a page that doesn't exist. Links to other websites (`http…`) automatically get `target="_blank" rel="noopener"` from the build, so they open in a new tab; no need to add it by hand.
 - Images: `/_blob/<32-hex id>` (canvas style) is rewritten to `assets/<id>.<ext>`; or write `assets/<file>` directly.
 - Keep styles inline (that is how the design is authored); shared classes go in the page's `<helmet><style>`.
 

@@ -60,6 +60,13 @@ def rewrite(text, assets, problems, page):
             problems.append('%s: link to a page that does not exist: %s' % (page, m.group(0)))
         return page_link(m.group(0))
     text = re.sub(r'\b([A-Za-z0-9_-]+)\.dc\.html', link, text)
+    # links to other websites open in a new tab (her request, 13 Dec 2026); mailto and page links are unchanged
+    def new_tab(m):
+        tag = m.group(0)
+        if not re.search(r'\shref="https?://', tag) or re.search(r'\starget=', tag):
+            return tag
+        return tag[:-1] + ' target="_blank" rel="noopener">'
+    text = re.sub(r'<a\b[^>]*>', new_tab, text)
     return text
 
 
