@@ -136,7 +136,7 @@ The header and the big line above are unchanged. Keep these when adding objects 
 | LARPing | `LARPing` | Interview-based essay and game on paid "evidence of merit"; five interviewees. (No public link to the essay/game yet.) |
 | Motley | `Motley` | Furniture from factory offcuts; built at VISAAVAA Industries, Lucknow; patent pending; VISAAVAA logo; maker portfolio (Google Drive link). |
 | Head Girl | `HeadGirl` | Head Girl 2026–27; what I changed (A-Level Further Maths, exam gaps, The Mosaic of Us); AND grid: TEDxBHIS, Basketball captain, Theatre (Friar Laurence, Romeo and Juliet in the style of Bertolt Brecht), Track and field; photos incl. cast photo next to the Mosaic sign photo. |
-| The Mosaic of Us | `MosaicOfUs` | School art festival, founding team, Head of Design, raised over $11,000; Instagram row ("The exhibit’s Instagram") with a Dainik Bhaskar press row under it (12 Dec 2026, Hindi); 01 first edition (20 Dec 2025, 7 photos); 02 This year (12 Dec 2026, competitions, stalls, 8 photos + **one empty "Group photo · to come" tile to fill**). |
+| The Mosaic of Us | `MosaicOfUs` | School art festival, founding team, Head of Design, raised over $11,000; Instagram row ("The exhibit’s Instagram") with a Dainik Bhaskar press row under it (12 Dec 2026, Hindi); 01 first edition (20 Dec 2025, 7 photos); 02 This year (12 Dec 2026, competitions, stalls, the team group photo (`assets/mosaic-group.jpg`, added 13 Dec 2026) and 9 more photos). |
 | Edunomix | `Edunomix` | Free economics/finance classes, Director, 32 chapters, Ukraine series with VCHYSYA, essay contest, Instagram posts, links. |
 | The Pickl Club | `PicklClub` | Pickleball arena brand, Creative Director, $36,000 merch, Franklin Sports partnership. |
 | CEEW | `CEEW` | Green Finance Centre research internship, Mar–Jul 2026, internship letter, DPI flow chart. |
@@ -159,16 +159,6 @@ The header and the big line above are unchanged. Keep these when adding objects 
 | Running | `Runner` | Race log, "I famously run without music." |
 
 ### 4.4 Open items (things the owner has said will come later)
-- Mosaic of Us: the **group photo**. Steps: (1) save the photo as `mosaic-group.jpg` (landscape, about 1600px wide)
-  and upload it to `src/assets/`; (2) in `src/pages/MosaicOfUs.dc.html` replace this exact block
-  ```html
-  <div aria-label="Group photo, to be added" style="grid-column:span 4;grid-row:span 2;background:#F7F6F1;border:1px dashed rgba(17,17,17,.28);display:flex;align-items:center;justify-content:center"><span style="font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#4a4842">Group photo · to come</span></div>
-  ```
-  with
-  ```html
-  <img src="assets/mosaic-group.jpg" alt="The Mosaic of Us team together at the 2026 edition" style="grid-column:span 4;grid-row:span 2;width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">
-  ```
-  (adjust the alt text to describe the actual photo; `object-position` moves the crop up/down). Commit; it deploys.
 - Inference: **Emergent Ventures** link `href="#"` (two places) → the grant page.
 - Redline: Diana Award / Bal Puraskar "result pending".
 - Safe Darshan: district for Vedadri is written as "Krishna" (her words). Since 2022 it is officially **NTR district**; ask if she wants it changed. "Uttar Pradesh Parishad" spelling was never confirmed.
