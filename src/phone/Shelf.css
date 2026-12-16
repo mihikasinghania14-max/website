@@ -9,3 +9,4 @@ html.dc-phone .shelf-wrap>div:nth-child(3){position:relative!important;left:auto
 html.dc-phone .shelf-wrap>div:nth-child(3)>div::after{content:"";position:absolute;left:-2000px;right:-2000px;top:100%;height:45px;background:linear-gradient(#E4E1D9 0 10px,#D9D6CD 10px);box-shadow:0 14px 22px -14px rgba(0,0,0,.45);z-index:-1;pointer-events:none}
 html.dc-phone .shelf-wrap span[style*="top:calc(100% + 15px)"]{top:calc(100% + 16px)!important;left:50%!important;transform:translateX(-50%);font-size:18px!important}
 html.dc-phone .shelf-bar{display:none!important}
+html.dc-phone .shelf-note{max-width:none!important}
