@@ -23,7 +23,7 @@ a,a *,button,button *,[role="button"],[role="button"] *,label,summary{cursor:url
 @media (hover:none){html,body,body *{cursor:auto}}
 </style>
 </helmet>
-<div style="width: 1440px; height: 3256px; position: relative; overflow: hidden; color: #111111; background-color: #ffffff">
+<div style="width: 1440px; height: 3360px; position: relative; overflow: hidden; color: #111111; background-color: #ffffff">
 <header style="position:relative;display:flex;align-items:center;justify-content:space-between;padding:20px 56px;color:#111111">
 <a href="Shelf.dc.html" style="font-family:'Archivo',sans-serif;font-weight:800;font-stretch:125%;font-size:17px;letter-spacing:1px;text-transform:uppercase;color:#111111;text-decoration:none">MIHIKA SINGHANIA</a>
 <nav aria-label="Main" style="display:flex;gap:30px;font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:1px;text-transform:uppercase"><a href="Shelf.dc.html" aria-current="page" style="display:flex;align-items:center;gap:8px;color:#111111;text-decoration:none"><span aria-hidden="true" style="width:6px;height:6px;border-radius:50%;background:#111111"></span>Shelf</a><a href="Index.dc.html" style="display:flex;align-items:center;gap:8px;color:#111111;text-decoration:none">Index</a><a href="Collage.dc.html" style="display:flex;align-items:center;gap:8px;color:#111111;text-decoration:none">Gallery</a><a href="About.dc.html" style="display:flex;align-items:center;gap:8px;color:#111111;text-decoration:none">About</a></nav>
@@ -62,13 +62,13 @@ a,a *,button,button *,[role="button"],[role="button"] *,label,summary{cursor:url
 </section>
 <section style="display:grid;grid-template-columns:200px minmax(0, 1fr);gap:64px;align-items:start;padding:40px 0;border-top:1px solid rgba(17,17,17,.16);border-bottom:1px solid rgba(17,17,17,.16)">
 <p style="margin:0;padding-top:6px;font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#4a4842">What’s next</p>
-<div style="display:grid;grid-template-columns:280px minmax(0, 1fr);gap:40px;align-items:center">
+<div style="display:flex;flex-direction:column;gap:28px">
 
-<figure style="margin:0;display:flex;flex-direction:column;gap:8px;min-width:0"><img src="/_blob/879e9f06e30b4011515c1c7ddaa16f82" alt="Render of the Louver-Optic reflector, a dark grey frame holding five red louvred facets with a mounting tab and stainless screw on each side" style="display:block;width:100%;height:auto;background:#F7F6F1"><figcaption style="font-family:'Geist Mono',monospace;font-size:11px;line-height:1.5;color:#4a4842">CAD render of the Louver-Optic reflector, 110 × 55 × 15 mm</figcaption></figure>
+
 <div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
 <h2 style="margin: 0; font-family: 'Newsreader',serif; font-weight: 500; font-size: 34px; line-height: 1.2; width: 629px">A $5 louvred reflector that keeps itself clean through the monsoon, with no battery and no wiring.</h2>
 <p style="margin: 0; font-family: 'Geist',sans-serif; font-size: 16px; line-height: 1.65; color: #2b2a26">It borrows light from the headlights behind it. Kanpur Nagar Nigam will distribute it from winter 2027.</p>
-</div>
+</div><div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:12px"><figure style="margin:0;display:flex;flex-direction:column;gap:8px;min-width:0"><a href="assets/redline-bracket-stress.jpg" target="_blank" rel="noopener" title="Open full size" style="display:block;background:#F7F6F1;padding:10px"><img src="assets/redline-bracket-stress.jpg" alt="Stress test of the steel bracket under an 800 N boot load, peak 159 MPa against a 240 MPa limit" style="display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#FFFFFF"></a><figcaption style="font-family:'Geist Mono',monospace;font-size:11px;line-height:1.5;color:#4a4842">Stress test on the bracket</figcaption></figure><figure style="margin:0;display:flex;flex-direction:column;gap:8px;min-width:0"><a href="assets/redline-see-through.jpg" target="_blank" rel="noopener" title="Open full size" style="display:block;background:#F7F6F1;padding:10px"><img src="assets/redline-see-through.jpg" alt="See-through views of the reflector assembly showing the red reflector, housing and mounting bolts" style="display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#FFFFFF"></a><figcaption style="font-family:'Geist Mono',monospace;font-size:11px;line-height:1.5;color:#4a4842">See-through view</figcaption></figure><figure style="margin:0;display:flex;flex-direction:column;gap:8px;min-width:0"><a href="assets/redline-parts.jpg" target="_blank" rel="noopener" title="Open full size" style="display:block;background:#F7F6F1;padding:10px"><img src="assets/redline-parts.jpg" alt="Every part of the reflector laid out flat, brackets, housings, red reflectors, bolts, washers and inserts" style="display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#FFFFFF"></a><figcaption style="font-family:'Geist Mono',monospace;font-size:11px;line-height:1.5;color:#4a4842">Every part laid out</figcaption></figure></div>
 </div>
 </section>
 <section id="links" style="display:flex;flex-direction:column;gap:28px">
@@ -83,7 +83,7 @@ a,a *,button,button *,[role="button"],[role="button"] *,label,summary{cursor:url
 </main>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3256}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3360}}'>
 class Component extends DCLogic {
   constructor(p) { super(p); this.state = { soundOn: false }; }
   renderVals() { return { soundOn: this.state.soundOn, soundOff: !this.state.soundOn, soundLabel: this.state.soundOn ? 'Turn sound off' : 'Turn sound on', toggleSound: () => this.setState({ soundOn: !this.state.soundOn }) }; }
